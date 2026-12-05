@@ -1,0 +1,54 @@
+/*
+ * Tema de marca para o relatório PDF de uma suíte de GEO.
+ *
+ * Carregue DEPOIS do CSS original, como segundo --css do pandoc:
+ *   --css <caminho>/geo-report-style.css \
+ *   --css <caminho>/geo-report-tema.css
+ *
+ * Só redefine tokens e a capa. Não copie regras do original para cá:
+ * quando a suíte atualizar o CSS base, este arquivo continua válido.
+ *
+ * Valores: troque os da seção :root pelos do marca.json do projeto
+ * (cores.primaria, cores.secundaria, cores.destaque, cores.fundo, cores.texto).
+ * Os padrões abaixo são a paleta neutra. Fonte: use a de fontes.titulo / fontes.texto
+ * do marca.json, instalada localmente; sem ela, cai nas fontes do sistema.
+ */
+
+:root {
+  --navy:    #0F172A;   /* fundo da capa: marca.cores.secundaria */
+  --blue:    #1E3A8A;   /* tom escuro da primária */
+  --accent:  #2563EB;   /* marca.cores.primaria */
+  --teal:    #60A5FA;   /* tom claro da primária */
+  --info:    #2563EB;
+  --text:    #111827;   /* marca.cores.texto */
+  --muted:   #475569;
+  --light:   #FFFFFF;   /* marca.cores.fundo */
+  --border:  rgba(0, 0, 0, 0.08);
+  --fonte-titulo: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --fonte-texto:  'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+body,
+.cover-eyebrow,
+.cover-domain,
+.cover-meta-item .label,
+.cover-meta-item .value {
+  font-family: var(--fonte-texto);
+}
+
+h1, h2, h3, h4 { font-family: var(--fonte-titulo); letter-spacing: -0.3px; }
+
+/* Capa no gradiente da marca */
+#cover-section {
+  background: linear-gradient(165deg, var(--blue) 0%, var(--accent) 50%, var(--teal) 100%);
+}
+
+#cover-section .cover-eyebrow { letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* Badge de score: branco sobre o gradiente, número na cor escura da marca */
+.geo-score-badge { background: #FFFFFF; color: var(--blue); }
+.geo-score-badge .score-label { color: var(--blue); }
+
+/* CTA/links na cor primária */
+a { color: var(--accent); }
+.btn, button { border-radius: 8px; background: var(--accent); color: #FFFFFF; }

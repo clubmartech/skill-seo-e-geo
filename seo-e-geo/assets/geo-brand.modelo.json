@@ -1,0 +1,22 @@
+{
+  "_comment": "Modelo de configuração de marca para o helper white-label de uma suíte de GEO (ex.: white-label/brand_config.py, se a sua suíte tiver). Gere a partir do marca.json do projeto: name = marca.nome, website = marca.site, colors = cores do marca.json (mapeamento no README da skill). Cores abaixo são a paleta neutra padrão; telefone vazio por padrão (contato pelo site).",
+
+  "name": "Empresa Exemplo",
+  "cover_tag": "Auditoria de GEO: visibilidade em buscadores de IA",
+  "website": "exemplo.com",
+  "phone": "",
+  "contact_name": "",
+
+  "colors": {
+    "primary": "#2563EB",
+    "primary_bright": "#60A5FA",
+    "secondary": "#0F172A",
+    "bg_deep": "#0F172A",
+    "bg_dark": "#0F172A",
+    "bg_card": "#0F172A",
+    "border": "#1E293B",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#60A5FA",
+    "text_accent": "#2563EB"
+  }
+}
